@@ -1,48 +1,41 @@
-# TheWizard Studio — AI Creative Studios & Privacy-First Android Apps
+# TheWizard Studio — Open-Source AI Creative, OLED & Privacy Android Tools
 
-[![Official Website](https://img.shields.io/badge/Website-thewizardapps.com-8B5CF6?style=for-the-badge)](https://thewizardapps.com)
-[![Free Browser Tools](https://img.shields.io/badge/9%20Free%20Web%20Tools-Zero%20Signup-06B6D4?style=for-the-badge)](https://thewizardapps.com/tools)
-[![Google Play](https://img.shields.io/badge/Google%20Play-11%20Android%20Apps-3DDC84?style=for-the-badge)](https://play.google.com/store/apps/developer?id=TheWizard)
-[![OpenAPI 3.1](https://img.shields.io/badge/AI%20Action%20Spec-openapi.json-10B981?style=for-the-badge)](https://thewizardapps.com/openapi.json)
+[![Official Hub](https://img.shields.io/badge/Official%20Site-thewizardapps.com-blueviolet.svg)](https://thewizardapps.com)
+[![Bluesky](https://img.shields.io/badge/Bluesky-%40thewizardapps.com-0285ff.svg)](https://bsky.app/profile/thewizardapps.com)
+[![YouTube](https://img.shields.io/badge/YouTube-%40TheWizardApps-red.svg)](https://www.youtube.com/@TheWizardApps)
+[![MCP Server](https://img.shields.io/badge/GitHub%20Packages-%40thewizardaaps%2Fmcp--server-emerald.svg)](https://github.com/TheWizardaaps/thewizard-mcp-server)
 
-We engineer high-speed **Android AI creative studios** and **zero-bloat, offline-capable Jetpack Compose utilities**, alongside **100% client-side browser tools** and open-source **Model Context Protocol (MCP)** developer tooling.
-
----
-
-## Flagship & Core Android Apps (11 Live on Google Play)
-
-| App | Category | Official Page & Store Link |
-| :--- | :--- | :--- |
-| **[PhotoFix - AI Photo Enhancer](https://thewizardapps.com/apps/photofix)** | 1-Tap 8K Photo Rescue, Face Deblur & 85mm AI Portrait Studio | [Google Play](https://play.google.com/store/apps/details?id=com.thewizard.photoenhancer) |
-| **[VibeAI: AI Video Creator](https://thewizardapps.com/apps/vibeai)** | Standalone Text-to-Video, Photo-to-Video & Director Enhancer | [Google Play](https://play.google.com/store/apps/details?id=com.thewizard.aivideo) |
-| **[Wallpaper Rotator: Auto Change](https://thewizardapps.com/apps/wallpaper-rotator)** | Zero-Drain `WorkManager` Local Folder Rotation & MP4 Live Loops | [Google Play](https://play.google.com/store/apps/details?id=com.aistudio.wallpaperrotator.wprrot) |
-| **[QR Magic: QR Barcode & Wallet](https://thewizardapps.com/apps/qr-magic)** | 5.0★ Offline QR/Barcode Scanner, Generator & Pass Wallet | [Google Play](https://play.google.com/store/apps/details?id=qrmagic.thewizard.com.qrmagic) |
-| **[GamerHub: LFG, News & Deals](https://thewizardapps.com/apps/gamerhub)** | Co-op/Ranked LFG Squad Finder, Game Deals & Release Radar | [Google Play](https://play.google.com/store/apps/details?id=com.aistudio.gamerhub.x8q9z) |
-| **[Smart File Opener: Open With](https://thewizardapps.com/apps/smart-file-opener)** | Local Magic-Byte Header Inspector & Hex/JSON Viewer | [Google Play](https://play.google.com/store/apps/details?id=com.thewizard.fileopener) |
-| **[EarSafe Guard: Sound Meter](https://thewizardapps.com/apps/earsafe-guard)** | Real-Time On-Device Decibel (dB) Meter & Exposure Guide | [Google Play](https://play.google.com/store/apps/details?id=com.aistudio.earsafe.guard) |
-| **[Midnight Dump – Zero-Glow Note](https://thewizardapps.com/apps/midnight-dump)** | True `#000000` OLED 2 AM Eye-Safe Brain-Dump Notepad | [Google Play](https://play.google.com/store/apps/details?id=com.aistudio.midnightnote.zeroglow) |
-| **[Screen Off Timer](https://thewizardapps.com/apps/screen-off-timer)** | Bedtime Countdown Screen Lock to Stop Streaming Drain | [Google Play](https://play.google.com/store/apps/details?id=com.thewizard.screenofftimer) |
-| **[Warranty Tracker](https://thewizardapps.com/apps/warranty-tracker)** | Receipt Photo Vault, Serial Numbers & Expiry Reminders | [Google Play](https://play.google.com/store/apps/details?id=com.aistudio.warrantytracker.wrtqxz) |
-| **[Sudoku Classic](https://thewizardapps.com/apps/sudoku-classic)** | Distraction-Free Offline True-Logic Sudoku (4 Tiers) | [Google Play](https://play.google.com/store/apps/details?id=com.thewizard.sudoku) |
+Official open-source developer & browser utility ecosystem behind **[thewizardapps.com](https://thewizardapps.com)** and our **11 privacy-first native Android apps** on Google Play.
 
 ---
 
-## 9 Free Zero-Signup Browser Utilities (`thewizardapps.com/tools`)
+## 7 Live Zero-Backend Browser Tools (GitHub Pages • 100% Local RAM)
 
-1. **[True-Black `#000000` OLED Wallpaper Checker & Crusher](https://thewizardapps.com/tools/oled-checker)** *(+ [GitHub Pages Mirror](https://TheWizardaaps.github.io/true-oled-black-checker/))*
-2. **[60fps Before & After Split-Slider Video Maker](https://thewizardapps.com/tools/before-after-video)**
-3. **[Reels, TikTok & Shorts 2026 Safe-Zone Previewer](https://thewizardapps.com/tools/safe-zone-checker)**
-4. **[Optical AI Portrait & Director Video Prompt Builder](https://thewizardapps.com/tools/prompt-builder)**
-5. **[Offline Custom SVG/PNG QR Generator & Screenshot Reader](https://thewizardapps.com/tools/qr-generator)**
-6. **[Zero-Upload Magic-Byte File Signature & Hex Inspector](https://thewizardapps.com/tools/file-identifier)** *(+ [GitHub Pages Mirror](https://TheWizardaaps.github.io/magic-byte-file-inspector/))*
-7. **[Live Browser Decibel Meter & Safe Listening Calculator](https://thewizardapps.com/tools/decibel-guide)**
-8. **[Zero-Glow `#000000` OLED Night-Vision Scratchpad](https://thewizardapps.com/tools/oled-notepad)**
-9. **[Playable Daily Single-Solution Logic Sudoku](https://thewizardapps.com/tools/daily-sudoku)**
+| Interactive Tool | Use Case | Live Demo | Repo |
+| :--- | :--- | :--- | :--- |
+| **True OLED Black Checker** | Measure exact `#000000` AMOLED pixels & crush near-black noise | [Launch Tool ↗](https://thewizardaaps.github.io/true-oled-black-checker/) | [Repo](https://github.com/TheWizardaaps/true-oled-black-checker) |
+| **Magic Byte File Inspector** | Inspect hex file signatures in local RAM before opening unknown downloads | [Launch Tool ↗](https://thewizardaaps.github.io/magic-byte-file-inspector/) | [Repo](https://github.com/TheWizardaaps/magic-byte-file-inspector) |
+| **Wi-Fi & vCard QR Print Studio** | Offline WPA3 Wi-Fi QR cards, vCard 3.0 & print-ready PNGs | [Launch Tool ↗](https://thewizardaaps.github.io/wifi-vcard-qr-print-studio/) | [Repo](https://github.com/TheWizardaaps/wifi-vcard-qr-print-studio) |
+| **Safe Decibel Exposure Calculator** | NIOSH 85 dB (3 dB) & OSHA 90 dB (5 dB) listening limits + WebAudio gauge | [Launch Tool ↗](https://thewizardaaps.github.io/safe-decibel-exposure-calculator/) | [Repo](https://github.com/TheWizardaaps/safe-decibel-exposure-calculator) |
+| **Warranty & Return Expiry Calculator** | Retail return dates, extended card warranties & offline `.ics` reminders | [Launch Tool ↗](https://thewizardaaps.github.io/warranty-return-expiry-calculator/) | [Repo](https://github.com/TheWizardaaps/warranty-return-expiry-calculator) |
+| **OLED Bedtime Battery Estimator** | Estimate annual battery cycles saved & test a `#000000` 2 AM scratchpad | [Launch Tool ↗](https://thewizardaaps.github.io/oled-bedtime-battery-burnin-estimator/) | [Repo](https://github.com/TheWizardaaps/oled-bedtime-battery-burnin-estimator) |
+| **Co-Op Squad & Deal Calculator** | Multi-timezone squad overlap & dollar-per-hour backlog value grader | [Launch Tool ↗](https://thewizardaaps.github.io/co-op-squad-and-deal-value-calculator/) | [Repo](https://github.com/TheWizardaaps/co-op-squad-and-deal-value-calculator) |
 
 ---
 
-## Open-Source Repositories & AI Agent Endpoints
+## Core Open-Source Developer & Prompt Repositories (9 Public Repos)
 
-- **[`thewizard-mcp-server`](https://github.com/TheWizardaaps/thewizard-mcp-server)** — Zero-dependency MCP server (`npx -y github:TheWizardaaps/thewizard-mcp-server`)
-- **[`android-ai-prompts-and-wallpaper-setups`](https://github.com/TheWizardaaps/android-ai-prompts-and-wallpaper-setups)** — 55+ optical portrait/video prompts & Android `WorkManager` automation guides
-- **Machine-Readable Endpoints:** [`llms.txt`](https://thewizardapps.com/llms.txt) • [`llms-full.txt`](https://thewizardapps.com/llms-full.txt) • [`ai-catalog.json`](https://thewizardapps.com/ai-catalog.json) • [`openapi.json`](https://thewizardapps.com/openapi.json)
+- **[thewizard-mcp-server](https://github.com/TheWizardaaps/thewizard-mcp-server)** — Zero-dependency MCP server exposing 53+ optical AI portrait/video prompts & AMOLED safe zones over stdio JSON-RPC 2.0
+- **[android-ai-prompts-and-wallpaper-setups](https://github.com/TheWizardaaps/android-ai-prompts-and-wallpaper-setups)** — Curated Markdown library of PhotoFix, VibeAI & Wallpaper Rotator configs
+- **[true-oled-black-checker](https://github.com/TheWizardaaps/true-oled-black-checker)** · **[magic-byte-file-inspector](https://github.com/TheWizardaaps/magic-byte-file-inspector)**
+- **[wifi-vcard-qr-print-studio](https://github.com/TheWizardaaps/wifi-vcard-qr-print-studio)** · **[safe-decibel-exposure-calculator](https://github.com/TheWizardaaps/safe-decibel-exposure-calculator)** · **[warranty-return-expiry-calculator](https://github.com/TheWizardaaps/warranty-return-expiry-calculator)** · **[oled-bedtime-battery-burnin-estimator](https://github.com/TheWizardaaps/oled-bedtime-battery-burnin-estimator)** · **[co-op-squad-and-deal-value-calculator](https://github.com/TheWizardaaps/co-op-squad-and-deal-value-calculator)**
+
+---
+
+## Media RSS Feeds & Canonical Documentation
+
+- **Master Media RSS (Prompts + Cinema + 4K OLED):** [https://thewizardapps.com/feeds/pinterest-all.xml](https://thewizardapps.com/feeds/pinterest-all.xml)
+- **PhotoFix Prompts RSS:** [https://thewizardapps.com/feeds/photofix-prompts.xml](https://thewizardapps.com/feeds/photofix-prompts.xml)
+- **VibeAI Cinema Reels RSS:** [https://thewizardapps.com/feeds/vibeai-cinema.xml](https://thewizardapps.com/feeds/vibeai-cinema.xml)
+- **4K OLED Wallpapers RSS:** [https://thewizardapps.com/feeds/oled-wallpapers.xml](https://thewizardapps.com/feeds/oled-wallpapers.xml)
+- **LLM / AI Catalog:** [https://thewizardapps.com/llms.txt](https://thewizardapps.com/llms.txt) · [https://thewizardapps.com/openapi.json](https://thewizardapps.com/openapi.json)
