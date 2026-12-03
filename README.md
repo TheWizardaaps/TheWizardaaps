@@ -1,11 +1,12 @@
 # TheWizard Studio — Open-Source AI Creative, OLED & Privacy Android Tools
 
 [![Official Hub](https://img.shields.io/badge/Official%20Site-thewizardapps.com-blueviolet.svg)](https://thewizardapps.com)
+[![Gaming Hub](https://img.shields.io/badge/Gaming%20Hub-thewizardgamer.com-ff3366.svg)](https://thewizardgamer.com)
 [![Bluesky](https://img.shields.io/badge/Bluesky-%40thewizardapps.com-0285ff.svg)](https://bsky.app/profile/thewizardapps.com)
 [![YouTube](https://img.shields.io/badge/YouTube-%40TheWizardApps-red.svg)](https://www.youtube.com/@TheWizardApps)
 [![MCP Server](https://img.shields.io/badge/GitHub%20Packages-%40thewizardaaps%2Fmcp--server-emerald.svg)](https://github.com/TheWizardaaps/thewizard-mcp-server)
 
-Official open-source developer & browser utility ecosystem behind **[thewizardapps.com](https://thewizardapps.com)** and our **11 privacy-first native Android apps** on Google Play.
+Official open-source developer & browser utility ecosystem behind **[thewizardapps.com](https://thewizardapps.com)**, our gaming portal **[thewizardgamer.com](https://thewizardgamer.com)**, and our **11 privacy-first native Android apps** on Google Play.
 
 ---
 
@@ -39,3 +40,4 @@ Official open-source developer & browser utility ecosystem behind **[thewizardap
 - **VibeAI Cinema Reels RSS:** [https://thewizardapps.com/feeds/vibeai-cinema.xml](https://thewizardapps.com/feeds/vibeai-cinema.xml)
 - **4K OLED Wallpapers RSS:** [https://thewizardapps.com/feeds/oled-wallpapers.xml](https://thewizardapps.com/feeds/oled-wallpapers.xml)
 - **LLM / AI Catalog:** [https://thewizardapps.com/llms.txt](https://thewizardapps.com/llms.txt) · [https://thewizardapps.com/openapi.json](https://thewizardapps.com/openapi.json)
+- **TheWizard Gamer RSS & AI Catalog:** [https://thewizardgamer.com/rss.xml](https://thewizardgamer.com/rss.xml) · [https://thewizardgamer.com/llms.txt](https://thewizardgamer.com/llms.txt)
