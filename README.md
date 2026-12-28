@@ -2,11 +2,12 @@
 
 [![Official Hub](https://img.shields.io/badge/Official%20Site-thewizardapps.com-blueviolet.svg)](https://thewizardapps.com)
 [![Gaming Hub](https://img.shields.io/badge/Gaming%20Hub-thewizardgamer.com-ff3366.svg)](https://thewizardgamer.com)
+[![X](https://img.shields.io/badge/X-%40TheWizardApps-111111.svg)](https://x.com/TheWizardApps)
 [![Bluesky](https://img.shields.io/badge/Bluesky-%40thewizardapps.com-0285ff.svg)](https://bsky.app/profile/thewizardapps.com)
 [![YouTube](https://img.shields.io/badge/YouTube-%40TheWizardApps-red.svg)](https://www.youtube.com/@TheWizardApps)
-[![MCP Server](https://img.shields.io/badge/GitHub%20Packages-%40thewizardaaps%2Fmcp--server-emerald.svg)](https://github.com/TheWizardaaps/thewizard-mcp-server)
+[![MCP Server](https://img.shields.io/badge/MCP%20Server-thewizard--mcp--server-emerald.svg)](https://github.com/TheWizardaaps/thewizard-mcp-server)
 
-Official open-source developer & browser utility ecosystem behind **[thewizardapps.com](https://thewizardapps.com)**, our gaming portal **[thewizardgamer.com](https://thewizardgamer.com)**, and our **11 privacy-first native Android apps** on Google Play.
+Official open-source developer & browser utility ecosystem behind **[thewizardapps.com](https://thewizardapps.com)**, our gaming portal **[thewizardgamer.com](https://thewizardgamer.com)** (29-country deals, 19 promo-code hubs & 32 server status checks), **19 zero-signup client-side browser tools**, **54 AI prompts**, and **15 live Google Play Android apps** (+ pre-release studios **Elio AI**, **Boom Blocks!**, **Overkill Brigade**, and **Magic Mob**).
 
 ---
 
@@ -24,20 +25,21 @@ Official open-source developer & browser utility ecosystem behind **[thewizardap
 
 ---
 
-## Core Open-Source Developer & Prompt Repositories (9 Public Repos)
+## Core Open-Source Developer & Prompt Repositories
 
-- **[thewizard-mcp-server](https://github.com/TheWizardaaps/thewizard-mcp-server)** — Zero-dependency MCP server exposing 53+ optical AI portrait/video prompts & AMOLED safe zones over stdio JSON-RPC 2.0
+- **[thewizard-mcp-server](https://github.com/TheWizardaaps/thewizard-mcp-server)** — Zero-dependency MCP server exposing 54 optical AI portrait/video prompts, 19 browser tools, 105 file signatures & AMOLED safe zones over stdio JSON-RPC 2.0 (`npx -y github:TheWizardaaps/thewizard-mcp-server`)
 - **[android-ai-prompts-and-wallpaper-setups](https://github.com/TheWizardaaps/android-ai-prompts-and-wallpaper-setups)** — Curated Markdown library of PhotoFix, VibeAI & Wallpaper Rotator configs
-- **[true-oled-black-checker](https://github.com/TheWizardaaps/true-oled-black-checker)** · **[magic-byte-file-inspector](https://github.com/TheWizardaaps/magic-byte-file-inspector)**
-- **[wifi-vcard-qr-print-studio](https://github.com/TheWizardaaps/wifi-vcard-qr-print-studio)** · **[safe-decibel-exposure-calculator](https://github.com/TheWizardaaps/safe-decibel-exposure-calculator)** · **[warranty-return-expiry-calculator](https://github.com/TheWizardaaps/warranty-return-expiry-calculator)** · **[oled-bedtime-battery-burnin-estimator](https://github.com/TheWizardaaps/oled-bedtime-battery-burnin-estimator)** · **[co-op-squad-and-deal-value-calculator](https://github.com/TheWizardaaps/co-op-squad-and-deal-value-calculator)**
+- **[simplyplay-iptv](https://github.com/TheWizardaaps/simplyplay-iptv/releases)** — Official Direct Universal APK releases (`v1.2.0`) & Fire TV Downloader code `5043078`
+- **[android-guides](https://thewizardaaps.github.io/android-guides/)** — Canonical Android technical guides & benchmarks
 
 ---
 
 ## Media RSS Feeds & Canonical Documentation
 
-- **Master Media RSS (Prompts + Cinema + 4K OLED):** [https://thewizardapps.com/feeds/pinterest-all.xml](https://thewizardapps.com/feeds/pinterest-all.xml)
-- **PhotoFix Prompts RSS:** [https://thewizardapps.com/feeds/photofix-prompts.xml](https://thewizardapps.com/feeds/photofix-prompts.xml)
-- **VibeAI Cinema Reels RSS:** [https://thewizardapps.com/feeds/vibeai-cinema.xml](https://thewizardapps.com/feeds/vibeai-cinema.xml)
-- **4K OLED Wallpapers RSS:** [https://thewizardapps.com/feeds/oled-wallpapers.xml](https://thewizardapps.com/feeds/oled-wallpapers.xml)
+- **Master Studio RSS:** [https://thewizardapps.com/rss.xml](https://thewizardapps.com/rss.xml)
+- **PhotoFix Prompts RSS:** [https://mylinksnowapp.web.app/feeds/pinterest-photofix.xml](https://mylinksnowapp.web.app/feeds/pinterest-photofix.xml)
+- **VibeAI Cinema Reels RSS:** [https://mylinksnowapp.web.app/feeds/pinterest-vibeai.xml](https://mylinksnowapp.web.app/feeds/pinterest-vibeai.xml)
+- **4K OLED Wallpapers RSS:** [https://mylinksnowapp.web.app/feeds/pinterest-wallpapers.xml](https://mylinksnowapp.web.app/feeds/pinterest-wallpapers.xml)
 - **LLM / AI Catalog:** [https://thewizardapps.com/llms.txt](https://thewizardapps.com/llms.txt) · [https://thewizardapps.com/openapi.json](https://thewizardapps.com/openapi.json)
 - **TheWizard Gamer RSS & AI Catalog:** [https://thewizardgamer.com/rss.xml](https://thewizardgamer.com/rss.xml) · [https://thewizardgamer.com/llms.txt](https://thewizardgamer.com/llms.txt)
+- **Support & Press:** `info@thewizardapps.com`
